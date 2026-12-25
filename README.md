@@ -1,14 +1,14 @@
 ### Mohamed Ahmed Elbereir
 
-**Forward Deployed AI Engineer** · Bahrain (GCC & Remote)  
-Bilingual (Arabic / English) engineer shipping production AI inside live enterprise constraints: governed Rust multi-agent runtimes, ERP/banking/tax rails, CPU-first voice control, and CUDA inference.
+**Forward Deployed AI Engineer (Technical Lead)** · Bahrain (GCC & Remote)  
+Bilingual (Arabic / English) player-coach engineer architecting production AI systems from the runtime/kernel layer up, coaching cross-functional teams onto custom agents, and owning regulated enterprise rollouts through executive sign-off.
 
-| Proof Point | Measured Outcome |
+| Ownership Pillar | Verified Outcome |
 |---|---|
-| **Enterprise ERP Copilot & MCP** | **-72%** ERP support issues · 16 read-only OAuth 2.0 MCP tools ([deskpilot](https://github.com/mdad-elec/deskpilot), [erpnext-mcp-native](https://github.com/mdad-elec/erpnext-mcp-native)) |
-| **Governed Multi-Agent Runtime (Rust)** | **40+ crates · 5,000+ commits · ~4,600+ tests** · **~5x faster** finance & fulfillment ops (KFH, Tap, ZATCA Phase 2) |
-| **Upstream CUDA & Inference PRs** | **+5.8% bit-exact speedup** on RTX 3090 + KV-cache conversation slots across 3 merged PRs in [zephel01/Abyss](https://github.com/zephel01/Abyss/pulls?q=is%3Apr+author%3Amdad-elec+is%3Amerged) |
-| **National-Scale Delivery** | **8.1M+ students** reached on UNICEF Sudan's offline-first Learning Passport with Microsoft |
+| **In-House ERP & Agent Enablement** | **-72%** ERP support issues · Replaced external ERP consultants via ETL + AI migration assistant (**98.2%** item accuracy across 5,169 invoices; **99%** PO API success) · Coached IT, Design & R&D teams onto custom agents |
+| **Governed Agent Runtime & Reliability** | **40+ Rust crates · 5,000+ commits · ~4,600+ tests** · **~5x faster** finance & logistics ops · Security incident containment, IDOR/idempotency hardening & 26-container AWS regional migration |
+| **Systems & Inference Depth** | **+5.8% bit-exact speedup** on RTX 3090 + KV-cache conversation slots across 3 merged PRs in [zephel01/Abyss](https://github.com/zephel01/Abyss/pulls?q=is%3Apr+author%3Amdad-elec+is%3Amerged) · Local 131K-context LLM serving · `0/10` echo self-interrupts in [voice-line](https://github.com/mdad-elec/voice-line) |
+| **National-Scale Team Leadership** | Led 6-person technical team shipping UNICEF Sudan's offline-first Learning Passport with Microsoft to **8.1M+ students** |
 
 ---
 
@@ -20,11 +20,11 @@ Bilingual (Arabic / English) engineer shipping production AI inside live enterpr
   *Benchmark write-up:* [Why voice agents cut themselves off when they hear their own voice, and a CPU-only fix](https://dev.to/mohamedahmed_elbereir_c8e/why-voice-agents-cut-themselves-off-when-they-hear-their-own-voice-and-a-cpu-only-fix-41dj)
 - **Upstream CUDA & Inference Contributions ([zephel01/Abyss](https://github.com/zephel01/Abyss))** — Merged [PR #84](https://github.com/zephel01/Abyss/pull/84) (fused DeepSeek V4.1 mHC column reads into one CUDA launch, `+5.8%` bit-exact on RTX 3090), [PR #86](https://github.com/zephel01/Abyss/pull/86) (multi-turn conversation KV-cache slots), and [PR #87](https://github.com/zephel01/Abyss/pull/87) (clean recovery on token-truncated DSML tool calls).
 
-#### Production Focus
+#### Three Production Focus Areas
 
-- **Governed Agent Runtimes:** Rust multi-agent orchestration, fail-closed human approval gates, ACP v1 / MCP / AG-UI boundaries, append-only audit ledgers.
-- **Regulated Enterprise & GCC Rails:** ERPNext / Frappe, Saudi ZATCA Phase 2 e-invoicing, KFH B2B payments (643 POP codes across 6 countries), Tap payments, Aramex / DHL / 3PL WMS webhooks.
-- **Deterministic Bilingual AI (Arabic / English):** Publishing and verification pipelines ([soutalumma.net](https://soutalumma.net) — Whisper back-transcription + gazetteer checks blocking 64/117 hallucinated datelines), CAMeL-BERT NER ([Acacia Pulse](https://www.linkedin.com/feed/update/urn:li:activity:7382656311361961984/) with MIT Media Lab).
+- **Governed Agent Runtimes & Local Inference:** Rust multi-agent orchestration, fail-closed human approval gates, ACP v1 / MCP / AG-UI boundaries, append-only audit ledgers, and local 131K-context serving (`Qwen4-35B-A3B`).
+- **Enterprise Rollout, Security & GCC Rails:** ERPNext v16 / Frappe, ERP-integrated e-commerce & idempotent checkout hardening, KFH live B2B settlement, Tap payments, Saudi ZATCA Phase 2 integration, Aramex / DHL / 3PL WMS, PLM (RabbitMQ / Speckle / Cognito), and security incident hardening.
+- **Cross-Functional Enablement & Bilingual AI:** Coaching IT, Design, and R&D 3D/media teams on custom agent workflows, IT RACI / hiring standards, deterministic bilingual publishing gates ([soutalumma.net](https://soutalumma.net) — `64/117` hallucinated datelines blocked), and Arabic NLP ([Acacia Pulse](https://www.linkedin.com/feed/update/urn:li:activity:7382656311361961984/) with MIT Media Lab).
 
 ---
 
