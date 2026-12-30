@@ -1,6 +1,6 @@
 # Mohamed Ahmed Elbereir
 
-**AI Systems Architect & Technical Lead** · Manama, Bahrain
+**AI Systems Architect & Engineer** · Manama, Bahrain
 
 [![Site](https://img.shields.io/badge/Site-mdad--elec.github.io-111418?style=flat-square&logo=safari&logoColor=d49b4b)](https://mdad-elec.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-mohamedahmed--elbereir-134a74?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamedahmed-elbereir)
