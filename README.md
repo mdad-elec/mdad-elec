@@ -18,14 +18,4 @@ Most of the production infrastructure I run is private. Below is a selection of 
 - **Real-Time Voice & Control:** Local-first voice systems for driving coding agents and long-horizon autonomous workflows without cloud speech dependencies.
 - **Enterprise & Public-Interest Platforms:** Native AI integrations for enterprise operations, verified bilingual media pipelines, and national-scale digital learning infrastructure.
 
-### Selected Public Work
-
-- **[voice-line](https://github.com/mdad-elec/voice-line):** Local-first WebRTC voice control for AI coding agents (Claude Code, Codex, OpenCode, Antigravity).
-- **[deskpilot](https://github.com/mdad-elec/deskpilot)** & **[erpnext-mcp-native](https://github.com/mdad-elec/erpnext-mcp-native):** Native in-Desk AI copilot and permission-enforced MCP server for ERPNext.
-- **Upstream Open Source:** Contributions across GPU inference ([zephel01/Abyss](https://github.com/zephel01/Abyss/pulls?q=is%3Apr+author%3Amdad-elec)) and NVIDIA's computer-use agent stack ([NVIDIA/NOCA](https://github.com/NVIDIA/NOCA/issues/100)).
-- **[UNICEF Sudan Learning Passport](https://sudan.learningpassport.org):** Led the technical team delivering Sudan's national offline-first learning platform with Microsoft, reaching millions of students.
-- **[Sout Al Umma](https://soutalumma.net):** Bilingual Arabic/English media platform backed by automated translation, narration, semantic search, and deterministic verification.
-
----
-
 [mdad-elec.github.io](https://mdad-elec.github.io/) · [LinkedIn](https://www.linkedin.com/in/mohamedahmed-elbereir) · [DEV.to](https://dev.to/mohamedahmed_elbereir) · [X (@babymdad)](https://x.com/babymdad) · [mdad.alwathig@gmail.com](mailto:mdad.alwathig@gmail.com)
